@@ -26,7 +26,7 @@ public class Main {
 
         // Sort by roll number
         System.out.println("\nSorted by Roll Number:");
-        SelectionSort.selectionSort(students, new SortByRollNo());
+        SelectionSort.selectionSort(students, new SortByRollNumb());
         students.forEach(System.out::println);
     }
 }
